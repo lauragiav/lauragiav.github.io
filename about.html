@@ -1,0 +1,579 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Laura Gil Ávila — Digital Marketing, Paid Media, Data & Analytics.">
+  <title>About — Laura Gil Ávila</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --cream: #f5f2eb;
+      --paper: #faf8f3;
+      --ink: #292820;
+      --muted: #777267;
+      --line: #ded9ce;
+      --accent: #9a8567;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--cream);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1120px, 88%);
+      margin: auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      padding: 25px 0;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 19px;
+      letter-spacing: 1px;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      font-size: 11px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .nav-links a:hover, .active {
+      color: var(--accent);
+    }
+
+    .language {
+      border: 1px solid var(--line);
+      background: transparent;
+      padding: 7px 12px;
+      cursor: pointer;
+      font: inherit;
+      font-size: 11px;
+    }
+
+    .intro {
+      padding: 100px 0 75px;
+      display: grid;
+      grid-template-columns: 1.5fr 0.7fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 24px;
+      font-weight: 600;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 400;
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: clamp(43px, 6vw, 75px);
+      max-width: 700px;
+      margin-bottom: 28px;
+    }
+
+    h1 em, h2 em { color: var(--accent); }
+
+    .lead {
+      max-width: 620px;
+      color: #625e55;
+      font-size: 15px;
+      line-height: 1.95;
+    }
+
+    .portrait {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      background: #e6dfd2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 12px;
+      text-align: center;
+      padding: 20px;
+    }
+
+    section { padding: 75px 0; }
+
+    .section-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    h2 { font-size: clamp(34px, 4vw, 48px); }
+
+    .section-number {
+      color: var(--accent);
+      font-size: 11px;
+      letter-spacing: 1px;
+    }
+
+    .story {
+      background: var(--paper);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .story-content {
+      max-width: 790px;
+      font-size: 15px;
+      color: #625e55;
+    }
+
+    .story-content p { margin-bottom: 20px; }
+
+    .expertise-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .expertise-item {
+      padding: 30px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      transition: background .25s;
+    }
+
+    .expertise-item:hover { background: var(--paper); }
+
+    .expertise-item span {
+      font-size: 10px;
+      color: var(--accent);
+      letter-spacing: 1px;
+    }
+
+    .expertise-item h3 {
+      font-size: 25px;
+      margin: 12px 0;
+    }
+
+    .expertise-item p {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .approach {
+      background: #eae5da;
+    }
+
+    .approach-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+    }
+
+    .approach-card {
+      border-top: 1px solid #bcb3a3;
+      padding-top: 20px;
+    }
+
+    .approach-card h3 {
+      font-size: 21px;
+      margin-bottom: 12px;
+    }
+
+    .approach-card p {
+      color: #6d675d;
+      font-size: 12px;
+    }
+
+    .education-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      border-top: 1px solid var(--line);
+      padding: 25px 0;
+    }
+
+    .education-box h3 { font-size: 22px; }
+
+    .education-box p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .contact {
+      background: var(--ink);
+      color: var(--paper);
+      text-align: center;
+      padding: 85px 20px;
+    }
+
+    .contact h2 {
+      font-size: clamp(40px, 6vw, 65px);
+      margin-bottom: 20px;
+    }
+
+    .contact p {
+      color: #c9c2b5;
+      font-size: 14px;
+      margin-bottom: 28px;
+    }
+
+    .contact a {
+      color: #e0cdb0;
+      border-bottom: 1px solid #8e806d;
+      padding-bottom: 5px;
+      font-size: 14px;
+    }
+
+    footer {
+      padding: 25px 0;
+      font-size: 10px;
+      color: var(--muted);
+      letter-spacing: 1px;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    [data-es] { display: none; }
+    body.spanish [data-en] { display: none; }
+    body.spanish [data-es] { display: revert; }
+
+    @media(max-width: 760px) {
+      .nav-links { gap: 12px; font-size: 9px; }
+      .intro { grid-template-columns: 1fr; padding: 65px 0; gap: 35px; }
+      .portrait { max-width: 250px; }
+      .approach-grid { grid-template-columns: repeat(2, 1fr); }
+      .education-box { grid-template-columns: 1fr; gap: 8px; }
+    }
+
+    @media(max-width: 480px) {
+      nav { flex-wrap: wrap; }
+      .nav-links { order: 3; width: 100%; justify-content: space-between; }
+      .expertise-grid { grid-template-columns: 1fr; }
+      .approach-grid { grid-template-columns: 1fr; }
+      .footer-content { flex-direction: column; }
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="index.html">LAURA GIL ÁVILA</a>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="work.html">Work</a>
+        <a href="about.html" class="active">About</a>
+        <a href="experience.html">Experience</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <button class="language" onclick="toggleLanguage()">ES / EN</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <div class="intro">
+      <div>
+        <p class="eyebrow">ABOUT ME · DIGITAL MARKETING</p>
+
+        <h1 data-en>Marketing with a strategic mindset and an <em>analytical perspective.</em></h1>
+        <h1 data-es>Marketing con mentalidad estratégica y una <em>visión analítica.</em></h1>
+
+        <p class="lead" data-en>
+          I'm Laura Gil Ávila, a digital marketing and communications professional
+          with experience in digital campaigns, social media, brand communication,
+          account coordination and performance analysis.
+        </p>
+
+        <p class="lead" data-es>
+          Soy Laura Gil Ávila, profesional del marketing digital y la comunicación,
+          con experiencia en campañas digitales, social media, comunicación de marca,
+          coordinación de cuentas y análisis de resultados.
+        </p>
+      </div>
+
+      <div class="portrait">
+        <span data-en>Your photograph will go here</span>
+        <span data-es>Tu fotografía irá aquí</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="story">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">01 / MY BACKGROUND</p>
+          <h2 data-en>My professional <em>journey.</em></h2>
+          <h2 data-es>Mi trayectoria <em>profesional.</em></h2>
+        </div>
+        <span class="section-number">ABOUT / 01</span>
+      </div>
+
+      <div class="story-content">
+        <div data-en>
+          <p>
+            Throughout my professional journey, I have worked across different
+            areas of the digital environment, contributing to campaign planning
+            and execution, content management, project coordination and
+            performance monitoring.
+          </p>
+          <p>
+            These experiences have helped me develop a broad understanding of
+            marketing, from brand communication and content strategy to digital
+            campaign execution and results analysis.
+          </p>
+          <p>
+            My current professional interests are particularly focused on Paid
+            Media, Performance Marketing and Data & Analytics. I'm interested
+            in understanding how strategy, creativity and data can work together
+            to improve marketing performance and contribute to business objectives.
+          </p>
+          <p>
+            My academic background in marketing and communication, together
+            with my ongoing specialisation in Big Data, Business Analytics and
+            Artificial Intelligence, reinforces my interest in a more strategic,
+            analytical and technology-driven approach to digital marketing.
+          </p>
+        </div>
+
+        <div data-es>
+          <p>
+            A lo largo de mi trayectoria profesional he trabajado en diferentes
+            áreas del entorno digital, participando en la planificación y
+            ejecución de campañas, la gestión de contenidos, la coordinación
+            de proyectos y el seguimiento de resultados.
+          </p>
+          <p>
+            Estas experiencias me han permitido desarrollar una visión transversal
+            del marketing, desde la comunicación de marca y la estrategia de
+            contenidos hasta la ejecución de campañas digitales y el análisis
+            de sus resultados.
+          </p>
+          <p>
+            Actualmente, mi interés profesional se centra especialmente en
+            Paid Media, Performance Marketing y Data & Analytics. Me interesa
+            comprender cómo la estrategia, la creatividad y los datos pueden
+            trabajar conjuntamente para mejorar el rendimiento del marketing
+            y contribuir a los objetivos de negocio.
+          </p>
+          <p>
+            Mi formación en marketing y comunicación, junto con mi actual
+            especialización en Big Data, Business Analytics e Inteligencia
+            Artificial, refuerza mi interés por una visión del marketing
+            digital más estratégica, analítica y tecnológica.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">02 / WHAT I DO</p>
+          <h2 data-en>Areas of <em>expertise.</em></h2>
+          <h2 data-es>Áreas de <em>especialización.</em></h2>
+        </div>
+        <span class="section-number">ABOUT / 02</span>
+      </div>
+
+      <div class="expertise-grid">
+        <article class="expertise-item">
+          <span>01</span>
+          <h3>Paid Media</h3>
+          <p data-en>Digital advertising campaigns, planning, monitoring and performance optimisation.</p>
+          <p data-es>Campañas de publicidad digital, planificación, seguimiento y optimización del rendimiento.</p>
+        </article>
+
+        <article class="expertise-item">
+          <span>02</span>
+          <h3>Digital Strategy</h3>
+          <p data-en>Digital marketing planning, brand communication and audience-focused strategies.</p>
+          <p data-es>Planificación de marketing digital, comunicación de marca y estrategias orientadas a las audiencias.</p>
+        </article>
+
+        <article class="expertise-item">
+          <span>03</span>
+          <h3>Data & Analytics</h3>
+          <p data-en>KPI monitoring, reporting, data interpretation and performance analysis.</p>
+          <p data-es>Seguimiento de KPIs, reporting, interpretación de datos y análisis de resultados.</p>
+        </article>
+
+        <article class="expertise-item">
+          <span>04</span>
+          <h3>Social Media & Content</h3>
+          <p data-en>Content planning, social media management and creative communication.</p>
+          <p data-es>Planificación de contenidos, gestión de redes sociales y comunicación creativa.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="approach">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">03 / MY APPROACH</p>
+          <h2 data-en>How I approach <em>marketing.</em></h2>
+          <h2 data-es>Mi forma de entender <em>el marketing.</em></h2>
+        </div>
+      </div>
+
+      <div class="approach-grid">
+        <article class="approach-card">
+          <h3 data-en>Strategy first</h3>
+          <h3 data-es>Estrategia primero</h3>
+          <p data-en>Understanding objectives and context before defining actions.</p>
+          <p data-es>Comprender los objetivos y el contexto antes de definir las acciones.</p>
+        </article>
+
+        <article class="approach-card">
+          <h3 data-en>Data-driven</h3>
+          <h3 data-es>Decisiones con datos</h3>
+          <p data-en>Using metrics and insights to evaluate performance and identify opportunities.</p>
+          <p data-es>Utilizar métricas e insights para evaluar resultados y detectar oportunidades.</p>
+        </article>
+
+        <article class="approach-card">
+          <h3 data-en>Creative thinking</h3>
+          <h3 data-es>Pensamiento creativo</h3>
+          <p data-en>Connecting messages, formats and audiences through relevant content.</p>
+          <p data-es>Conectar mensajes, formatos y audiencias mediante contenidos relevantes.</p>
+        </article>
+
+        <article class="approach-card">
+          <h3 data-en>Continuous growth</h3>
+          <h3 data-es>Mejora continua</h3>
+          <p data-en>Learning, adapting and identifying ways to improve marketing outcomes.</p>
+          <p data-es>Aprender, adaptarse e identificar oportunidades de mejora.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">04 / EDUCATION</p>
+          <h2 data-en>Education & <em>learning.</em></h2>
+          <h2 data-es>Formación y <em>aprendizaje.</em></h2>
+        </div>
+      </div>
+
+      <div class="education-box">
+        <div>
+          <h3>Big Data, Business Analytics & AI</h3>
+          <p>ESIC University · 2027</p>
+        </div>
+        <p data-en>Master's degree · Expected completion 2027</p>
+        <p data-es>Máster · Finalización prevista en 2027</p>
+      </div>
+
+      <div class="education-box">
+        <div>
+          <h3 data-en>Event Marketing</h3>
+          <h3 data-es>Marketing para Eventos</h3>
+          <p>Escuela Internacional de Protocolo · 2025</p>
+        </div>
+        <p data-en>Master's degree</p>
+        <p data-es>Máster</p>
+      </div>
+
+      <div class="education-box">
+        <div>
+          <h3 data-en>Global Marketing Management</h3>
+          <h3 data-es>Dirección de Marketing Global</h3>
+          <p>ESIC University · 2024</p>
+        </div>
+        <p data-en>Higher Technical Qualification</p>
+        <p data-es>Técnico Superior</p>
+      </div>
+
+      <div class="education-box">
+        <div>
+          <h3 data-en>Digital Business Management</h3>
+          <h3 data-es>Dirección y Gestión de Empresas Digitales</h3>
+          <p>ESIC University · 2023</p>
+        </div>
+        <p data-en>Degree</p>
+        <p data-es>Grado</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <p class="eyebrow">LET'S CONNECT</p>
+    <h2 data-en>Let's talk about <em>what's next.</em></h2>
+    <h2 data-es>Hablemos de <em>lo que viene.</em></h2>
+    <p data-en>Interested in connecting or exploring a professional opportunity?</p>
+    <p data-es>¿Te interesa conectar o explorar una oportunidad profesional?</p>
+    <a href="mailto:Laura.gil.0306@gmail.com">Laura.gil.0306@gmail.com</a>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-content">
+    <span>© 2026 LAURA GIL ÁVILA</span>
+    <a href="https://www.linkedin.com/in/laura-gil-avila03/" target="_blank" rel="noopener">LINKEDIN ↗</a>
+    <span>MADRID, SPAIN</span>
+  </div>
+</footer>
+
+<script>
+  function toggleLanguage() {
+    document.body.classList.toggle('spanish');
+    document.documentElement.lang =
+      document.body.classList.contains('spanish') ? 'es' : 'en';
+  }
+</script>
+
+</body>
+</html>
