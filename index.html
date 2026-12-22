@@ -1,1 +1,563 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Laura Gil Ávila — Digital Marketing, Paid Media, Data & Analytics and Growth Portfolio.">
+  <title>Laura Gil Ávila | Digital Marketing Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --cream: #F1EBDD;
+      --ivory: #FAF8F3;
+      --ink: #29251F;
+      --taupe: #927D60;
+      --beige: #D8CEBC;
+      --muted: #81796D;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--cream);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1180px, 88%);
+      margin: auto;
+    }
+
+    header {
+      padding: 26px 0;
+      border-bottom: 1px solid var(--beige);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: .08em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+      font-size: 12px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    .nav-links a:hover,
+    .footer-links a:hover {
+      color: var(--taupe);
+    }
+
+    .language {
+      border: 1px solid var(--taupe);
+      background: transparent;
+      padding: 7px 12px;
+      cursor: pointer;
+      font: inherit;
+      font-size: 11px;
+      letter-spacing: .08em;
+    }
+
+    .hero {
+      min-height: 590px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 100px 0 90px;
+    }
+
+    .eyebrow, .section-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      color: var(--taupe);
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(65px, 10vw, 125px);
+      font-weight: 400;
+      line-height: .92;
+      letter-spacing: -.045em;
+      max-width: 1000px;
+      margin: 30px 0;
+    }
+
+    .hero h1 em {
+      color: var(--taupe);
+      font-weight: 400;
+    }
+
+    .hero-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 30px;
+      margin-top: 35px;
+    }
+
+    .hero-description {
+      max-width: 480px;
+      font-size: 15px;
+      color: #61594E;
+    }
+
+    .location {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      color: var(--muted);
+      letter-spacing: .1em;
+      white-space: nowrap;
+    }
+
+    .section {
+      padding: 100px 0;
+      border-top: 1px solid var(--beige);
+    }
+
+    .section-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      margin-bottom: 40px;
+      gap: 20px;
+    }
+
+    .section-heading h2 {
+      font: 400 clamp(44px, 6vw, 72px)/1 'Cormorant Garamond', serif;
+      margin-top: 12px;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 35px;
+    }
+
+    .filter {
+      border: 1px solid var(--beige);
+      background: transparent;
+      border-radius: 30px;
+      padding: 9px 16px;
+      font: 11px 'DM Sans', sans-serif;
+      cursor: pointer;
+      transition: .25s;
+    }
+
+    .filter:hover, .filter.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--ivory);
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 45px 25px;
+    }
+
+    .project-card {
+      display: block;
+      transition: opacity .25s, transform .3s;
+    }
+
+    .project-card:hover { transform: translateY(-5px); }
+
+    .project-visual {
+      aspect-ratio: 1.45;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+      position: relative;
+      background: var(--ivory);
+    }
+
+    .visual-one { background: #E8B7A5; }
+    .visual-two { background: #D5D8C6; }
+    .visual-three { background: #C6B9A5; }
+    .visual-four { background: #D8C6B5; }
+    .visual-five { background: #B9B7A9; }
+    .visual-six { background: #E1D8C9; }
+
+    .visual-title {
+      font: 500 clamp(35px, 5vw, 65px)/.95 'Cormorant Garamond', serif;
+      text-align: center;
+      max-width: 400px;
+    }
+
+    .visual-tag {
+      position: absolute;
+      bottom: 18px;
+      left: 20px;
+      font: 9px 'DM Mono', monospace;
+      letter-spacing: .12em;
+    }
+
+    .project-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+      gap: 15px;
+      padding-top: 17px;
+    }
+
+    .project-info h3 {
+      font: 500 25px 'Cormorant Garamond', serif;
+    }
+
+    .project-info p {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .project-number {
+      font: 10px 'DM Mono', monospace;
+      color: var(--taupe);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 70px;
+    }
+
+    .about-grid h2 {
+      font: 400 clamp(48px, 6vw, 75px)/.98 'Cormorant Garamond', serif;
+    }
+
+    .about-text {
+      max-width: 560px;
+      color: #61594E;
+      font-size: 15px;
+    }
+
+    .specialties {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .specialties span {
+      border: 1px solid var(--beige);
+      padding: 9px 13px;
+      font-size: 11px;
+    }
+
+    .contact {
+      background: var(--ink);
+      color: var(--ivory);
+      padding: 90px 0;
+    }
+
+    .contact h2 {
+      font: 400 clamp(55px, 9vw, 105px)/.95 'Cormorant Garamond', serif;
+      max-width: 850px;
+      margin: 25px 0;
+    }
+
+    .contact .eyebrow { color: #C4B49A; }
+
+    .contact-email {
+      display: inline-block;
+      margin-top: 20px;
+      border-bottom: 1px solid #C4B49A;
+      padding-bottom: 7px;
+      font-size: 15px;
+    }
+
+    footer {
+      background: var(--ink);
+      color: #C8BFAF;
+      padding: 25px 0;
+      border-top: 1px solid #50483D;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+      font-size: 11px;
+    }
+
+    .footer-links { display: flex; gap: 20px; }
+
+    @media (max-width: 700px) {
+      .nav-links { gap: 12px; font-size: 9px; }
+      .logo { font-size: 11px; }
+      .hero { min-height: 520px; padding: 75px 0; }
+      .hero-bottom { align-items: start; flex-direction: column; }
+      .project-grid { grid-template-columns: 1fr; gap: 35px; }
+      .about-grid { grid-template-columns: 1fr; gap: 30px; }
+      .section { padding: 70px 0; }
+      .section-heading { align-items: start; flex-direction: column; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="#">LAURA GIL ÁVILA</a>
+
+      <div class="nav-links">
+        <a href="#work" data-es="Proyectos" data-en="Work">Work</a>
+        <a href="#about" data-es="Sobre mí" data-en="About">About</a>
+        <a href="#contact" data-es="Contacto" data-en="Contact">Contact</a>
+        <button class="language" id="language">ES / EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="container hero">
+    <p class="eyebrow" data-es="Portfolio de Marketing Digital · 2026" data-en="Digital Marketing Portfolio · 2026">
+      Digital Marketing Portfolio · 2026
+    </p>
+
+    <h1>
+      Digital thinking.<br>
+      <em>Measurable impact.</em>
+    </h1>
+
+    <div class="hero-bottom">
+      <p class="hero-description"
+         data-es="Combino estrategia digital, creatividad y análisis de datos para transformar ideas en acciones y resultados medibles."
+         data-en="I combine digital strategy, creativity and data analysis to turn ideas into action and measurable results.">
+        I combine digital strategy, creativity and data analysis to turn ideas into action and measurable results.
+      </p>
+
+      <p class="location">MADRID, SPAIN · 2026</p>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <p class="section-label" data-es="Una selección de mi trabajo" data-en="A selection of my work">A selection of my work</p>
+          <h2 data-es="Proyectos seleccionados" data-en="Selected work">Selected work</h2>
+        </div>
+        <p class="location">01 — PORTFOLIO</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter active" data-filter="all">All / Todos</button>
+        <button class="filter" data-filter="strategy">Strategy</button>
+        <button class="filter" data-filter="paid">Paid Media</button>
+        <button class="filter" data-filter="analytics">Analytics</button>
+        <button class="filter" data-filter="creative">Creative</button>
+        <button class="filter" data-filter="real">Professional Work</button>
+      </div>
+
+      <div class="project-grid">
+
+        <a href="#contact" class="project-card" data-category="strategy creative">
+          <div class="project-visual visual-one">
+            <span class="visual-title">POPPI<br>HAS LANDED</span>
+            <span class="visual-tag">BRAND STRATEGY · CONCEPT</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Poppi Has Landed</h3>
+              <p>Brand Strategy · Creative Campaign</p>
+            </div>
+            <span class="project-number">01</span>
+          </div>
+        </a>
+
+        <a href="#contact" class="project-card" data-category="strategy creative">
+          <div class="project-visual visual-two">
+            <span class="visual-title">SPAIN<br>CHOOSES<br>OWALA</span>
+            <span class="visual-tag">MARKET RESEARCH · GROWTH</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Spain Chooses Owala</h3>
+              <p>Market Research · Strategy</p>
+            </div>
+            <span class="project-number">02</span>
+          </div>
+        </a>
+
+        <a href="#contact" class="project-card" data-category="paid strategy">
+          <div class="project-visual visual-three">
+            <span class="visual-title">€1,000<br>vs €10,000</span>
+            <span class="visual-tag">MEDIA STRATEGY · BUDGET</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>€1,000 vs €10,000</h3>
+              <p>Paid Media · Media Planning</p>
+            </div>
+            <span class="project-number">03</span>
+          </div>
+        </a>
+
+        <a href="#contact" class="project-card" data-category="analytics">
+          <div class="project-visual visual-four">
+            <span class="visual-title">THE FULL<br>GROWTH<br>SYSTEM</span>
+            <span class="visual-tag">DATA · PERFORMANCE</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>The Full Growth System</h3>
+              <p>Analytics · Performance Marketing</p>
+            </div>
+            <span class="project-number">04</span>
+          </div>
+        </a>
+
+        <a href="#contact" class="project-card" data-category="creative strategy">
+          <div class="project-visual visual-five">
+            <span class="visual-title">CAN AI<br>CREATE THE<br>CAMPAIGN?</span>
+            <span class="visual-tag">CREATIVE TESTING · AI</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Can AI Create the Campaign?</h3>
+              <p>Creative Strategy · AI</p>
+            </div>
+            <span class="project-number">05</span>
+          </div>
+        </a>
+
+        <a href="#contact" class="project-card" data-category="real">
+          <div class="project-visual visual-six">
+            <span class="visual-title">SUTEGA<br>PROJECTS</span>
+            <span class="visual-tag">PROFESSIONAL EXPERIENCE</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Sutega / STG Group</h3>
+              <p>Digital Marketing · Content · Analytics</p>
+            </div>
+            <span class="project-number">06</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div>
+        <p class="section-label" data-es="Un poco sobre mí" data-en="A little about me">A little about me</p>
+        <h2>Strategy meets creativity.</h2>
+      </div>
+
+      <div class="about-text">
+        <p data-es="Soy Laura Gil Ávila, profesional de marketing digital con experiencia en comunicación, gestión de redes sociales, campañas digitales y análisis de resultados. Me interesa conectar la visión estratégica con la creatividad y los datos para desarrollar acciones de marketing con impacto."
+           data-en="I'm Laura Gil Ávila, a digital marketing professional with experience in communications, social media management, digital campaigns and performance analysis. I'm interested in connecting strategic thinking, creativity and data to build marketing initiatives with impact.">
+          I'm Laura Gil Ávila, a digital marketing professional with experience in communications, social media management, digital campaigns and performance analysis. I'm interested in connecting strategic thinking, creativity and data to build marketing initiatives with impact.
+        </p>
+
+        <div class="specialties">
+          <span>Digital Marketing</span>
+          <span>Paid Media</span>
+          <span>Data & Analytics</span>
+          <span>Growth Strategy</span>
+          <span>Social Media</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <p class="eyebrow" data-es="¿Hablamos?" data-en="Let's connect">Let's connect</p>
+      <h2 data-es="Let's make something meaningful." data-en="Let's make something meaningful.">
+        Let's make something meaningful.
+      </h2>
+      <a class="contact-email" href="mailto:Laura.gil.0306@gmail.com">
+        Laura.gil.0306@gmail.com ↗
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <span>© 2026 LAURA GIL ÁVILA</span>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/laura-gil-avila03/" target="_blank" rel="noopener">LINKEDIN ↗</a>
+      <a href="mailto:Laura.gil.0306@gmail.com">EMAIL ↗</a>
+    </div>
+    <span>DIGITAL MARKETING PORTFOLIO</span>
+  </div>
+</footer>
+
+<script>
+  const languageButton = document.getElementById('language');
+  let currentLanguage = 'en';
+
+  languageButton.addEventListener('click', () => {
+    currentLanguage = currentLanguage === 'en' ? 'es' : 'en';
+    document.documentElement.lang = currentLanguage;
+
+    document.querySelectorAll('[data-es]').forEach(element => {
+      element.textContent = element.dataset[currentLanguage];
+    });
+
+    languageButton.textContent = currentLanguage === 'en' ? 'ES / EN' : 'EN / ES';
+  });
+
+  const filterButtons = document.querySelectorAll('.filter');
+  const projectCards = document.querySelectorAll('.project-card');
+
+  filterButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      filterButtons.forEach(item => item.classList.remove('active'));
+      button.classList.add('active');
+
+      const filter = button.dataset.filter;
+
+      projectCards.forEach(card => {
+        const categories = card.dataset.category.split(' ');
+        card.style.display =
+          filter === 'all' || categories.includes(filter) ? 'block' : 'none';
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
+
